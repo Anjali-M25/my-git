@@ -1,0 +1,6 @@
+CREATE or replace ddl_git_test (
+    ORDER_ID NUMBER,
+    CUSTOMER_ID NUMBER,
+    PRODUCT_NAME VARCHAR(100),
+    SALES_AMOUNT NUMBER(10,2)
+);
